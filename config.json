@@ -1,0 +1,18 @@
+{
+  "FajrAngle": 20,
+  "IshaAngle": 18,
+  "AsrFactor": 1,
+  "IhtiyatMinutes": 2,
+  "ImsakMinutes": 10,
+  "RemindBeforeMinutes": 10,
+  "LocationRefreshMinutes": 30,
+  "MovedThresholdKm": 5,
+  "UseIpFallback": true,
+  "ShowStartupToast": true,
+  "PopupScreen": "secondary",
+  "UseCustomAppName": false,
+  "ManualLatitude": null,
+  "ManualLongitude": null,
+  "ManualLabel": null,
+  "Prayers": ["Subuh", "Dzuhur", "Ashar", "Maghrib", "Isya"]
+}
